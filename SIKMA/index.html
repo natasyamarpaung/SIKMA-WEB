@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SIKMA — Sistem Informasi Klinik Mahasiswa</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏥</span>
+                <span class="logo-text">SIKMA</span>
+            </a>
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="hamburger">
+                <span></span><span></span><span></span>
+            </label>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html" class="active">Beranda</a></li>
+                    <li><a href="daftar.html">Daftar Berobat</a></li>
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- HERO -->
+        <section class="hero">
+            <div class="hero-bg"></div>
+            <div class="container hero-content">
+                <div class="hero-badge">🩺 Klinik Kampus Online</div>
+                <h1>Daftarkan Keluhan<br>Kesehatanmu di Sini</h1>
+                <p>Antri lebih cepat, tidak perlu datang dulu.<br>Daftarkan jadwal berobatmu secara online dan hemat waktu.</p>
+                <div class="hero-actions">
+                    <a href="daftar.html" class="btn btn-primary">+ Daftar Sekarang</a>
+                    <a href="riwayat.html" class="btn btn-ghost">Lihat Riwayat →</a>
+                </div>
+                <div class="hero-note">✅ Gratis untuk seluruh mahasiswa aktif</div>
+            </div>
+        </section>
+
+        <!-- LAYANAN -->
+        <section class="section">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Jenis Layanan Klinik</h2>
+                    <p>Tersedia berbagai layanan kesehatan untuk mahasiswa</p>
+                </div>
+                <div class="service-grid">
+                    <div class="service-card">
+                        <div class="service-icon" style="background:#fef3c7;color:#d97706;">💊</div>
+                        <h3>Konsultasi Umum</h3>
+                        <p>Pemeriksaan kesehatan umum dan konsultasi dengan dokter</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon" style="background:#dbeafe;color:#2563eb;">🩹</div>
+                        <h3>Perawatan Luka</h3>
+                        <p>Penanganan luka ringan hingga sedang oleh tenaga medis</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon" style="background:#dcfce7;color:#16a34a;">💉</div>
+                        <h3>Imunisasi</h3>
+                        <p>Program vaksinasi dan imunisasi bagi mahasiswa kampus</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon" style="background:#fce7f3;color:#db2777;">🧪</div>
+                        <h3>Laboratorium</h3>
+                        <p>Pemeriksaan darah, urin, dan tes kesehatan lainnya</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon" style="background:#ede9fe;color:#7c3aed;">🧠</div>
+                        <h3>Kesehatan Mental</h3>
+                        <p>Konseling psikologi dan kesehatan mental mahasiswa</p>
+                    </div>
+                    <div class="service-card">
+                        <div class="service-icon" style="background:#f0fdf4;color:#15803d;">📋</div>
+                        <h3>Surat Keterangan</h3>
+                        <p>Penerbitan surat keterangan sakit dan sehat</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CARA DAFTAR -->
+        <section class="section section-alt">
+            <div class="container">
+                <div class="section-header">
+                    <h2>Cara Mendaftar</h2>
+                    <p>Hanya 3 langkah mudah untuk mendapatkan layanan</p>
+                </div>
+                <div class="steps">
+                    <div class="step-item">
+                        <div class="step-num">01</div>
+                        <div class="step-info">
+                            <h3>Isi Formulir</h3>
+                            <p>Lengkapi data diri dan keluhan kesehatanmu</p>
+                        </div>
+                    </div>
+                    <div class="step-arrow">→</div>
+                    <div class="step-item">
+                        <div class="step-num">02</div>
+                        <div class="step-info">
+                            <h3>Kirim Data</h3>
+                            <p>Klik tombol daftar dan data tersimpan otomatis</p>
+                        </div>
+                    </div>
+                    <div class="step-arrow">→</div>
+                    <div class="step-item">
+                        <div class="step-num">03</div>
+                        <div class="step-info">
+                            <h3>Datang ke Klinik</h3>
+                            <p>Tunjukkan nomor antrian saat tiba di klinik</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- STATISTIK -->
+        <section class="section">
+            <div class="container">
+                <div class="stats-row">
+                    <div class="stat-box">
+                        <div class="stat-val" id="statTotal">0</div>
+                        <div class="stat-desc">Pendaftaran Hari Ini</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-val">6</div>
+                        <div class="stat-desc">Jenis Layanan</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-val">08–16</div>
+                        <div class="stat-desc">Jam Operasional</div>
+                    </div>
+                    <div class="stat-box">
+                        <div class="stat-val">Gratis</div>
+                        <div class="stat-desc">Untuk Mahasiswa Aktif</div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🏥</span>
+                <strong>SIKMA</strong>
+                <p>Sistem Informasi Klinik Mahasiswa — Kampus Sehat, Mahasiswa Berprestasi.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="daftar.html">Daftar Berobat</a></li>
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Jam Klinik</h4>
+                <ul>
+                    <li>Senin – Jumat</li>
+                    <li>08.00 – 16.00 WIB</li>
+                    <li>Gedung A Lt. 1</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2025 SIKMA &mdash; Natasya Marpaung | 241121269 | SI-B Pagi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

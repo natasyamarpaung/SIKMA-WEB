@@ -1,0 +1,168 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Daftar Berobat — SIKMA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏥</span>
+                <span class="logo-text">SIKMA</span>
+            </a>
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="hamburger">
+                <span></span><span></span><span></span>
+            </label>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="daftar.html" class="active">Daftar Berobat</a></li>
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+
+                <div class="page-header">
+                    <div class="page-header-icon">🩺</div>
+                    <div>
+                        <h1>Formulir Pendaftaran Berobat</h1>
+                        <p class="page-subtitle">Isi data dengan benar untuk mendapatkan nomor antrian</p>
+                    </div>
+                </div>
+
+                <div class="form-layout">
+
+                    <form id="formPengajuan" class="form-card">
+                        <fieldset>
+                            <legend>Data Pendaftaran</legend>
+
+                            <p id="formError" class="form-error"></p>
+
+                            <div class="form-group">
+                                <label for="nama">Nama Lengkap</label>
+                                <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap sesuai KTM">
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="nim">NIM</label>
+                                    <input type="text" id="nim" name="nim" placeholder="Contoh: 12345678" maxlength="8">
+                                </div>
+                                <div class="form-group">
+                                    <label for="prodi">Program Studi</label>
+                                    <select id="prodi" name="prodi">
+                                        <option value="">— Pilih Program Studi —</option>
+                                        <option value="Sistem Informasi">Sistem Informasi</option>
+                                        <option value="Teknik Informatika">Teknik Informatika</option>
+                                        <option value="Manajemen">Manajemen</option>
+                                        <option value="Akuntansi">Akuntansi</option>
+                                    </select>
+                                </div>
+                            </div>
+
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label for="layanan">Jenis Layanan</label>
+                                    <select id="layanan" name="layanan">
+                                        <option value="">— Pilih Layanan —</option>
+                                        <option value="Konsultasi Umum">Konsultasi Umum</option>
+                                        <option value="Perawatan Luka">Perawatan Luka</option>
+                                        <option value="Imunisasi">Imunisasi</option>
+                                        <option value="Laboratorium">Laboratorium</option>
+                                        <option value="Kesehatan Mental">Kesehatan Mental</option>
+                                        <option value="Surat Keterangan">Surat Keterangan</option>
+                                    </select>
+                                </div>
+                                <div class="form-group">
+                                    <label for="tanggal">Tanggal Kunjungan</label>
+                                    <input type="date" id="tanggal" name="tanggal">
+                                </div>
+                            </div>
+
+                            <div class="form-group">
+                                <label for="keterangan">Keterangan (opsional)</label>
+                                <textarea id="keterangan" name="keterangan" rows="3"
+                                    placeholder="Ceritakan keluhan kesehatanmu secara singkat..."></textarea>
+                            </div>
+
+                            <div class="form-actions">
+                                <button type="submit" class="btn btn-primary">✅ Daftarkan Sekarang</button>
+                                <button type="reset" class="btn btn-outline">↺ Reset</button>
+                            </div>
+                        </fieldset>
+                    </form>
+
+                    <aside class="form-aside">
+                        <div class="aside-card">
+                            <h4>📌 Informasi Klinik</h4>
+                            <ul class="aside-list">
+                                <li>🕗 Buka: Senin–Jumat, 08.00–16.00</li>
+                                <li>📍 Gedung A, Lantai 1</li>
+                                <li>📞 Ext. 1234</li>
+                            </ul>
+                        </div>
+                        <div class="aside-card">
+                            <h4>⚠️ Perhatian</h4>
+                            <ul class="aside-list">
+                                <li>Bawa KTM saat datang ke klinik</li>
+                                <li>Hadir 10 menit sebelum jadwal</li>
+                                <li>Khusus mahasiswa aktif</li>
+                            </ul>
+                        </div>
+                    </aside>
+
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🏥</span>
+                <strong>SIKMA</strong>
+                <p>Sistem Informasi Klinik Mahasiswa — Kampus Sehat, Mahasiswa Berprestasi.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="daftar.html">Daftar Berobat</a></li>
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Jam Klinik</h4>
+                <ul>
+                    <li>Senin – Jumat</li>
+                    <li>08.00 – 16.00 WIB</li>
+                    <li>Gedung A Lt. 1</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2025 SIKMA — Natasya Marpaung | 241121269 | SI-B Pagi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>

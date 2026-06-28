@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Riwayat Kunjungan — SIKMA</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <header class="navbar">
+        <div class="container navbar-inner">
+            <a href="index.html" class="logo">
+                <span class="logo-icon">🏥</span>
+                <span class="logo-text">SIKMA</span>
+            </a>
+            <input type="checkbox" id="navToggle" class="nav-toggle">
+            <label for="navToggle" class="hamburger">
+                <span></span><span></span><span></span>
+            </label>
+            <nav>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="daftar.html">Daftar Berobat</a></li>
+                    <li><a href="riwayat.html" class="active">Riwayat</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+        <section class="section">
+            <div class="container">
+
+                <div class="page-header">
+                    <div class="page-header-icon">📋</div>
+                    <div>
+                        <h1>Riwayat Kunjungan</h1>
+                        <p class="page-subtitle">Daftar semua pendaftaran berobat yang telah dilakukan</p>
+                    </div>
+                </div>
+
+                <div class="table-toolbar">
+                    <div class="toolbar-left">
+                        <span class="badge-count" id="dataCount">0 pendaftaran</span>
+                    </div>
+                    <div class="toolbar-right">
+                        <a href="daftar.html" class="btn btn-primary btn-sm">+ Daftar Baru</a>
+                        <button id="btnHapusSemua" class="btn btn-danger btn-sm" style="display:none;">🗑 Hapus Semua</button>
+                    </div>
+                </div>
+
+                <div class="table-responsive">
+                    <table class="data-table">
+                        <thead>
+                            <tr>
+                                <th>No</th>
+                                <th>Nama</th>
+                                <th>NIM</th>
+                                <th>Jenis Layanan</th>
+                                <th>Tanggal</th>
+                                <th>Keterangan</th>
+                                <th>Aksi</th>
+                            </tr>
+                        </thead>
+                        <tbody id="tableBody">
+                            <!-- Diisi JavaScript -->
+                        </tbody>
+                    </table>
+                </div>
+
+                <div id="emptyState" class="empty-state" style="display:none;">
+                    <div class="empty-icon">🏥</div>
+                    <h3>Belum Ada Pendaftaran</h3>
+                    <p>Kamu belum pernah mendaftar berobat. Yuk daftar sekarang!</p>
+                    <a href="daftar.html" class="btn btn-primary">+ Daftar Berobat</a>
+                </div>
+
+            </div>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-inner">
+            <div class="footer-brand">
+                <span class="logo-icon">🏥</span>
+                <strong>SIKMA</strong>
+                <p>Sistem Informasi Klinik Mahasiswa — Kampus Sehat, Mahasiswa Berprestasi.</p>
+            </div>
+            <div class="footer-links">
+                <h4>Menu</h4>
+                <ul>
+                    <li><a href="index.html">Beranda</a></li>
+                    <li><a href="daftar.html">Daftar Berobat</a></li>
+                    <li><a href="riwayat.html">Riwayat</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h4>Jam Klinik</h4>
+                <ul>
+                    <li>Senin – Jumat</li>
+                    <li>08.00 – 16.00 WIB</li>
+                    <li>Gedung A Lt. 1</li>
+                </ul>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <div class="container">
+                <p>© 2025 SIKMA — Natasya Marpaung | 241121269 | SI-B Pagi</p>
+            </div>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+
+</html>
